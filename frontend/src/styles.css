@@ -1,0 +1,290 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f3f4f6;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.page-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+}
+
+.page-card + .page-card {
+  margin-top: 1.25rem;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  font-weight: 600;
+  color: #374151;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  color: #111827;
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 1.25rem;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.page-title {
+  margin: 0 0 1rem;
+  font-size: clamp(1.8rem, 2.4vw, 2.4rem);
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.site-brand {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.site-nav a,
+.site-nav button {
+  padding: 0.7rem 1rem;
+  background: #eef2ff;
+  color: #1d4ed8;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav button:hover {
+  background: #dbeafe;
+}
+
+.alert {
+  margin: 1rem 0;
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.error {
+  margin: 1rem 0;
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.success {
+  margin: 1rem 0;
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.report-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.report-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.report-card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.report-card-content {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.report-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.report-card p {
+  margin: 0;
+  color: #4b5563;
+  line-height: 1.65;
+}
+
+.report-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.secondary-link {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+
+.page-header-row {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1.8fr 1fr;
+  align-items: start;
+  margin-bottom: 1.5rem;
+}
+
+.stats-grid {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.stat-card {
+  background: #eff6ff;
+  border-radius: 18px;
+  padding: 1rem;
+  border: 1px solid #dbeafe;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 1.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.filters-row {
+  display: flex;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.filters-row input,
+.filters-row select {
+  flex: 1 1 220px;
+}
+
+.meta-text {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.read-only-field {
+  padding: 0.95rem 1rem;
+  background: #f8fafc;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  color: #111827;
+}
+
+.role-badge {
+  display: inline-flex;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  background: #e0f2fe;
+  color: #0c4a6e;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.report-preview {
+  width: 100%;
+  max-height: 340px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 1px solid #d1d5db;
+}
+
+.checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+@media (max-width: 900px) {
+  .page-header-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+}
